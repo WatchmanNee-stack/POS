@@ -5,12 +5,12 @@ const SESSION_SECRET = process.env.VERCEL_DEMO_SESSION_SECRET ?? 'dailycare-demo
 const SESSION_HOURS = 12
 
 const users = {
-  josh: { name: 'Josh', username: 'josh', role: 'super_admin', branch: 'Accra Central' },
+  josh: { name: 'Josh', username: 'Josh', role: 'super_admin', branch: 'Accra Central' },
   Solomon: { name: 'Solomon', username: 'Solomon', role: 'super_admin', branch: 'Accra Central' },
-  ama: { name: 'Ama', username: 'ama', role: 'cashier', branch: 'Accra Central' },
-  branchmanager: { name: 'Branch Manager', username: 'branchmanager', role: 'branch_manager', branch: 'Accra Central' },
-  supervisor: { name: 'Supervisor', username: 'supervisor', role: 'supervisor', branch: 'Accra Central' },
-  pharmacist: { name: 'Pharmacist', username: 'pharmacist', role: 'pharmacist', branch: 'Accra Central' },
+  Ama: { name: 'Ama', username: 'Ama', role: 'cashier', branch: 'Accra Central' },
+  "Branch Manager": { name: 'Branch Manager', username: 'Branch Manager', role: 'branch_manager', branch: 'Accra Central' },
+  Supervisor: { name: 'Supervisor', username: 'Supervisor', role: 'supervisor', branch: 'Accra Central' },
+  Pharmacist: { name: 'Pharmacist', username: 'Pharmacist', role: 'pharmacist', branch: 'Accra Central' },
 }
 
 const encode = (value) => Buffer.from(value).toString('base64url')
