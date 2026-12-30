@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connect to server</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #10231d; font-family: system-ui, sans-serif; color: #10231d; }
+      form { background: #fff; border-radius: 12px; padding: 32px; width: min(360px, calc(100vw - 96px)); }
+      h1 { margin: 0 0 8px; font-size: 22px; }
+      input, button { box-sizing: border-box; width: 100%; min-height: 44px; border-radius: 8px; font: inherit; }
+      input { border: 1px solid #d5dfda; padding: 0 12px; margin: 6px 0 12px; }
+      button { border: 0; background: #0b4f3f; color: #fff; font-weight: 600; cursor: pointer; }
+      #problem { color: #9f2017; }
+    </style>
+  </head>
+  <body>
+    <form>
+      <h1>Connect to the server</h1>
+      <p>Enter the address of the branch computer.</p>
+      <p id="problem" role="alert"></p>
+      <label>Server address<input id="url" placeholder="192.168.1.10:8000" required autofocus /></label>
+      <button>Connect</button>
+    </form>
+    <script src="setup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "name": "dailycare-pos",
+  "productName": "DailyCare POS",
+  "version": "0.1.0",
+  "description": "Desktop app for the POS",
+  "author": "DailyCare",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win",
+    "test": "node --test server-url.test.js"
+  },
+  "build": {
+    "appId": "com.dailycare.pos",
+    "files": [
+      "main.js",
+      "preload.js",
+      "setup.html",
+      "setup.js",
+      "server-url.js"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  }
+}

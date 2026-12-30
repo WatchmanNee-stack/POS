@@ -1,0 +1,26 @@
+{
+  "name": "dailycare-pos-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "mock": "node mock/server.mjs",
+    "build": "vue-tsc --noEmit && vite build",
+    "test": "node --test mock/server.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@lucide/vue": "^1.97.0",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9",
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5"
+  }
+}

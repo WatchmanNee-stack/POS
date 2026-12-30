@@ -1,0 +1,66 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Colours sampled from the design exports in /POS */
+:root {
+  --page: #f3f6f4;
+  --surface: #ffffff;
+  --line: #d5dfda;
+  --ink: #10231d;
+  --muted: #5b6b65;
+  --primary: #0b4f3f;
+  --primary-text: #0b4f3f;
+  --tile: #dff2e6;
+  --danger: #9f2017;
+  color-scheme: light;
+}
+.dark {
+  --page: #0c1411;
+  --surface: #16221e;
+  --line: #2e3f38;
+  --ink: #eef4f1;
+  --muted: #9aada5;
+  --primary: #1b7a62;
+  --primary-text: #6fd0b2;
+  --tile: #143424;
+  --danger: #ff9b91;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-text: var(--primary-text);
+  --color-tile: var(--tile);
+  --color-danger: var(--danger);
+  --color-side: #10231d;
+  --color-accent: #f2d43a;
+}
+.dark { --color-side: #070d0b; }
+
+body { @apply bg-page font-sans text-ink antialiased; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid #2a9d7c; outline-offset: 2px; }
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 font-semibold disabled:opacity-60;
+}
+@utility card {
+  @apply rounded-xl border border-line bg-surface;
+}
+@utility field {
+  @apply min-h-11 w-full rounded-lg border border-line bg-surface px-4;
+}
+@utility btn-primary {
+  @apply btn bg-primary text-white;
+}
+@utility btn-outline {
+  @apply btn border border-line bg-surface text-primary-text;
+}
