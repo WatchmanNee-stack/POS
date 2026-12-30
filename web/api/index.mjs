@@ -6,6 +6,7 @@ const SESSION_HOURS = 12
 
 const users = {
   josh: { name: 'Josh', username: 'josh', role: 'super_admin', branch: 'Accra Central' },
+  Solomon: { name: 'Solomon', username: 'Solomon', role: 'super_admin', branch: 'Accra Central' },
   ama: { name: 'Ama', username: 'ama', role: 'cashier', branch: 'Accra Central' },
   branchmanager: { name: 'Branch Manager', username: 'branchmanager', role: 'branch_manager', branch: 'Accra Central' },
   supervisor: { name: 'Supervisor', username: 'supervisor', role: 'supervisor', branch: 'Accra Central' },
