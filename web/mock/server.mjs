@@ -22,6 +22,8 @@ export function createMockServer() {
   const users = {
     Josh: { name: 'Josh', username: 'Josh', role: 'super_admin', branch: 'Accra Central' },
 
+    Solomon: { name: 'Solomon', username: 'Solomon', role: 'super_admin', branch: 'Accra Central' },
+
     Ama: { name: 'Ama', username: 'Ama', role: 'cashier', branch: 'Accra Central' },
 
     "Branch Manager": { name: 'Branch Manager', username: 'Branch Manager', role: 'branch_manager', branch: 'Accra Central' },
