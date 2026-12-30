@@ -48,6 +48,11 @@ function send(res, status, data, headers = {}) {
 }
 
 async function body(req) {
+  if (req.body !== undefined) {
+    if (typeof req.body === 'string') return Buffer.from(req.body)
+    if (Buffer.isBuffer(req.body) || req.body instanceof Uint8Array) return Buffer.from(req.body)
+    return Buffer.from(JSON.stringify(req.body))
+  }
   const chunks = []
   for await (const chunk of req) chunks.push(chunk)
   return Buffer.concat(chunks)
